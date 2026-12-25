@@ -8,6 +8,9 @@
 3. 等待弹窗显示手机名称及连接结果 Success。
 4. 在手机上播放音频，即可通过电脑耳机收听。
   连接成功后可以直接关闭窗口，软件会在系统托盘中继续运行。
+## 下载
+https://github.com/Cry5t4lJ4d3/BlueTooth-Audio-Bridge/releases/latest
+下载 BAB.zip，解压后运行 BAB.exe。
 ## 一些未解决的BUG  
 ### 连接成功但没有声音？
 
